@@ -1,0 +1,3006 @@
+{
+  "info": {
+    "_postman_id": "3f324103-4a09-48e6-8040-d683eda6a745",
+    "name": "Linear Commerce api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54142055",
+    "_collection_link": "https://go.postman.co/collection/54142055-3f324103-4a09-48e6-8040-d683eda6a745?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Login",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"admin@admin.com\",\r\n  \"password\": \"admin@1234\",\r\n  \"keepLoggedIn\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/auth/signin",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "auth",
+            "signin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Login Copy",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"admin@admin.com\",\r\n  \"password\": \"admin@1234\",\r\n  \"keepLoggedIn\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/auth/signin",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "auth",
+            "signin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Dashboard",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/dashboard/data?",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "dashboard",
+            "data"
+          ],
+          "query": [
+            {
+              "key": "",
+              "value": null
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CREATE Product",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"products\": [\r\n    {\r\n      \"name\": \"Ethereal Quartz Watch\",\r\n      \"description\": \"Premium quartz watch with minimalist design\",\r\n      \"price\": 349,\r\n      \"category\": \"Timepieces\",\r\n      \"stock\": 124\r\n    },\r\n    {\r\n      \"name\": \"Cognac Leather Weekender\",\r\n      \"description\": \"Handcrafted leather weekend bag\",\r\n      \"price\": 890,\r\n      \"category\": \"Travel Gear\",\r\n      \"stock\": 4\r\n    },\r\n    {\r\n      \"name\": \"Serenity Ceramic Vase\",\r\n      \"description\": \"Hand-thrown ceramic vase with matte finish\",\r\n      \"price\": 45,\r\n      \"category\": \"Living\",\r\n      \"stock\": 50\r\n    },\r\n    {\r\n      \"name\": \"Artisan Obsidian Pen\",\r\n      \"description\": \"Luxury writing instrument with obsidian accents\",\r\n      \"price\": 125,\r\n      \"category\": \"Stationery\",\r\n      \"stock\": 512\r\n    },\r\n    {\r\n      \"name\": \"Nordic Minimalist Watch\",\r\n      \"description\": \"Clean Scandinavian design with silver mesh strap\",\r\n      \"price\": 350,\r\n      \"category\": \"Timepieces\",\r\n      \"stock\": 89\r\n    },\r\n    {\r\n      \"name\": \"Athletic Flow Sneakers\",\r\n      \"description\": \"Breathable mesh sneakers for perfect daily wear\",\r\n      \"price\": 540,\r\n      \"category\": \"Footwear\",\r\n      \"stock\": 234\r\n    }\r\n  ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/bulk",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "bulk"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "prod 1",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Ethereal Quartz Watch\",\r\n  \"description\": \"Premium quartz watch with minimalist design\",\r\n  \"price\": 349,\r\n  \"category\": \"Timepieces\",\r\n  \"stock\": 124,\r\n  \"status\": \"ACTIVE\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "prod 2",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Cognac Leather Weekender\",\r\n  \"description\": \"Handcrafted leather bag\",\r\n  \"price\": 890,\r\n  \"category\": \"Travel Gear\",\r\n  \"stock\": 4,\r\n  \"status\":\"ACTIVE\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "prod3",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Serenity Ceramic Vase\",\r\n  \"description\": \"Hand-thrown ceramic vase\",\r\n  \"price\": 45,\r\n  \"category\": \"Living\",\r\n  \"stock\": 50,\r\n  \"status\":\"DRAFT\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "prod 4",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Artisan Obsidian Pen\",\r\n  \"description\": \"Luxury writing instrument\",\r\n  \"price\": 125,\r\n  \"category\": \"Stationery\",\r\n  \"stock\": 512,\r\n  \"status\": \"ACTIVE\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "prod 5",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Nordic Minimalist Watch\",\r\n  \"description\": \"Clean Scandinavian design\",\r\n  \"price\": 350,\r\n  \"category\": \"Timepieces\",\r\n  \"stock\": 89,\r\n  \"status\": \"ACTIVE\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "prod 6",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Athletic Flow Sneakers\",\r\n  \"description\": \"Breathable mesh sneakers\",\r\n  \"price\": 540,\r\n  \"category\": \"Footwear\",\r\n  \"stock\": 234,\r\n  \"status\": \"ACTIVE\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET Product",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET Product1",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET Product2",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/products/2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET Product3",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/products/3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET Product4",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/products/4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET Product5",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/products/5",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "5"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET Product 6",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/products/6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "6"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "product 2 up",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Cognac Leather Weekender - Limited Edition\",\r\n  \"description\": \"Handcrafted leather bag\",\r\n  \"price\": 890,\r\n  \"category\": \"Travel Gear\",\r\n  \"stock\": 4,\r\n  \"status\":\"ACTIVE\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "product 1 up",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Ethereal Quartz Watch - Black Edition\",\r\n  \"description\": \"Premium quartz watch with minimalist design\",\r\n  \"price\": 349,\r\n  \"category\": \"Timepieces\",\r\n  \"stock\": 124,\r\n  \"status\": \"ACTIVE\"\r\n  \r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "product 3 up",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Serenity Ceramic Vase - Large\",\r\n  \"description\": \"Hand-thrown ceramic vase\",\r\n  \"price\": 45,\r\n  \"category\": \"Living\",\r\n  \"stock\": 50,\r\n  \"status\":\"DRAFT\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "product 4 up",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Artisan Obsidian Pen - Gold Trim\",\r\n  \"description\": \"Luxury writing instrument\",\r\n  \"price\": 125,\r\n  \"category\": \"Stationery\",\r\n  \"stock\": 512,\r\n  \"status\": \"ACTIVE\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "product 5 up",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Nordic Minimalist Watch -Titanium\",\r\n  \"description\": \"Clean Scandinavian design\",\r\n  \"price\": 350,\r\n  \"category\": \"Timepieces\",\r\n  \"stock\": 89,\r\n  \"status\": \"ACTIVE\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/5",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "5"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "product 6 up",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Athletic Flow Sneakers - Pro Edition\",\r\n  \"description\": \"Breathable mesh sneakers\",\r\n  \"price\": 540,\r\n  \"category\": \"Footwear\",\r\n  \"stock\": 234,\r\n  \"status\": \"ACTIVE\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "6"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "prod1",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjgzMzA5LCJleHAiOjE3NzkyNzUzMDl9.vLpSbnwwCoc-m0vxs7VumYUwwWYjLpQKEy4zz53m4lo",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "prod2",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjgzMzA5LCJleHAiOjE3NzkyNzUzMDl9.vLpSbnwwCoc-m0vxs7VumYUwwWYjLpQKEy4zz53m4lo",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "prod3",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjgzMzA5LCJleHAiOjE3NzkyNzUzMDl9.vLpSbnwwCoc-m0vxs7VumYUwwWYjLpQKEy4zz53m4lo",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "prod4",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjgzMzA5LCJleHAiOjE3NzkyNzUzMDl9.vLpSbnwwCoc-m0vxs7VumYUwwWYjLpQKEy4zz53m4lo",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "prod 5",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjgzMzA5LCJleHAiOjE3NzkyNzUzMDl9.vLpSbnwwCoc-m0vxs7VumYUwwWYjLpQKEy4zz53m4lo",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "prod 6",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjgzMzA5LCJleHAiOjE3NzkyNzUzMDl9.vLpSbnwwCoc-m0vxs7VumYUwwWYjLpQKEy4zz53m4lo",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "restore prod 1",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/restore/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "restore",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "restore prod 2",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/restore/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "restore",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "restore prod 3",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/restore/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "restore",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "restore prod 4",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/restore/4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "restore",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "restore prod 5",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/restore/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "restore",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "restore prod 6",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/products/restore/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "products",
+            "restore",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "order1",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"customer\": {\r\n    \"order id\" :\"#ORD - 7729\",\r\n    \"name\": \"Julianne Deville\",\r\n    \"email\": \"j.deville@atelier.design\",\r\n    \"shippingAddress\": {\r\n      \"street\": \"742 Atelier Way, Suite 400\",\r\n      \"city\": \"San Francisco\",\r\n      \"state\": \"CA\",\r\n      \"zipCode\": \"94103\",\r\n      \"country\": \"United States\"\r\n    }\r\n  },\r\n  \"items\": [\r\n    {\r\n      \"productId\": 5,\r\n      \"name\": \"Nordic Minimalist Watch\",\r\n      \"price\": 350,\r\n      \"quantity\": 2,\r\n      \"sku\": \"NMW-2024-S\"\r\n    },\r\n    {\r\n      \"productId\": 6,\r\n      \"name\": \"Athletic Flow Sneakers\",\r\n      \"price\": 540,\r\n      \"quantity\": 1,\r\n      \"sku\": \"AFS-8821-B\"\r\n    }\r\n  ],\r\n  \"subtotal\": 1240,\r\n  \"tax\": 0,\r\n  \"shipping\": 0,\r\n  \"total\": 1240,\r\n  \"status\": \"Pending\",\r\n  \"paymentStatus\": \"Pending\",\r\n  \"ACTION\" : \"Update\"\r\n  \r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/orders",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "order 2",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"customer\": {\r\n    \"order id\" :\"#ORD - 7729\",\r\n    \"name\": \"Julianne Deville\",\r\n    \"email\": \"j.deville@atelier.design\",\r\n    \"shippingAddress\": {\r\n      \"street\": \"742 Atelier Way, Suite 400\",\r\n      \"city\": \"San Francisco\",\r\n      \"state\": \"CA\",\r\n      \"zipCode\": \"94103\",\r\n      \"country\": \"United States\"\r\n    }\r\n  },\r\n  \"items\": [\r\n    {\r\n      \"productId\": 5,\r\n      \"name\": \"Nordic Minimalist Watch\",\r\n      \"price\": 350,\r\n      \"quantity\": 2,\r\n      \"sku\": \"NMW-2024-S\"\r\n    },\r\n    {\r\n      \"productId\": 6,\r\n      \"name\": \"Athletic Flow Sneakers\",\r\n      \"price\": 540,\r\n      \"quantity\": 1,\r\n      \"sku\": \"AFS-8821-B\"\r\n    }\r\n  ],\r\n  \"subtotal\": 1240,\r\n  \"tax\": 0,\r\n  \"shipping\": 0,\r\n  \"total\": 1240,\r\n  \"status\": \"Pending\",\r\n  \"paymentStatus\": \"Pending\",\r\n  \"ACTION\" : \"Update\"\r\n  \r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/orders",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "order3",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"customer\": {\r\n    \"order id\" :\"#ORD - 7729\",\r\n    \"name\": \"Julianne Deville\",\r\n    \"email\": \"j.deville@atelier.design\",\r\n    \"shippingAddress\": {\r\n      \"street\": \"742 Atelier Way, Suite 400\",\r\n      \"city\": \"San Francisco\",\r\n      \"state\": \"CA\",\r\n      \"zipCode\": \"94103\",\r\n      \"country\": \"United States\"\r\n    }\r\n  },\r\n  \"items\": [\r\n    {\r\n      \"productId\": 5,\r\n      \"name\": \"Nordic Minimalist Watch\",\r\n      \"price\": 350,\r\n      \"quantity\": 2,\r\n      \"sku\": \"NMW-2024-S\"\r\n    },\r\n    {\r\n      \"productId\": 6,\r\n      \"name\": \"Athletic Flow Sneakers\",\r\n      \"price\": 540,\r\n      \"quantity\": 1,\r\n      \"sku\": \"AFS-8821-B\"\r\n    }\r\n  ],\r\n  \"subtotal\": 1240,\r\n  \"tax\": 0,\r\n  \"shipping\": 0,\r\n  \"total\": 1240,\r\n  \"status\": \"Pending\",\r\n  \"paymentStatus\": \"Pending\",\r\n  \"ACTION\" : \"Update\"\r\n  \r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/orders",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "order4",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"customer\": {\r\n    \"order id\" :\"#ORD - 7729\",\r\n    \"name\": \"Julianne Deville\",\r\n    \"email\": \"j.deville@atelier.design\",\r\n    \"shippingAddress\": {\r\n      \"street\": \"742 Atelier Way, Suite 400\",\r\n      \"city\": \"San Francisco\",\r\n      \"state\": \"CA\",\r\n      \"zipCode\": \"94103\",\r\n      \"country\": \"United States\"\r\n    }\r\n  },\r\n  \"items\": [\r\n    {\r\n      \"productId\": 5,\r\n      \"name\": \"Nordic Minimalist Watch\",\r\n      \"price\": 350,\r\n      \"quantity\": 2,\r\n      \"sku\": \"NMW-2024-S\"\r\n    },\r\n    {\r\n      \"productId\": 6,\r\n      \"name\": \"Athletic Flow Sneakers\",\r\n      \"price\": 540,\r\n      \"quantity\": 1,\r\n      \"sku\": \"AFS-8821-B\"\r\n    }\r\n  ],\r\n  \"subtotal\": 1240,\r\n  \"tax\": 0,\r\n  \"shipping\": 0,\r\n  \"total\": 1240,\r\n  \"status\": \"Pending\",\r\n  \"paymentStatus\": \"Pending\",\r\n  \"ACTION\" : \"Update\"\r\n  \r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/orders",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET orders",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/orders",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get ord 1",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/orders/by-order-id/ORD-0001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "by-order-id",
+            "ORD-0001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get ord 2",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/orders/by-order-id/ORD-0002",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "by-order-id",
+            "ORD-0002"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get ord 3",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/orders/by-order-id/ORD-0002",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "by-order-id",
+            "ORD-0002"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get ord 4",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/orders/by-order-id/ORD-0002",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "by-order-id",
+            "ORD-0002"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get ord 5",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/orders/by-order-id/ORD-0002",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "by-order-id",
+            "ORD-0002"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "up ord1",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"date\": \"oct 24,2023\",\r\n  \"ACTION\": \"Update\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/orders/ORD-0001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "ORD-0001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "up ord2",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"date\": \"oct 24,2023\",\r\n  \"ACTION\": \"Update\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/orders/ORD-0001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "ORD-0001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "up ord3",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"date\": \"oct 24,2023\",\r\n  \"ACTION\": \"Update\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/orders/ORD-0001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "ORD-0001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "up ord4",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"date\": \"oct 24,2023\",\r\n  \"ACTION\": \"Update\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/orders/ORD-0001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "ORD-0001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "up ord5",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"date\": \"oct 24,2023\",\r\n  \"ACTION\": \"Update\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/orders/ORD-0001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "ORD-0001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "del ord1",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/orders/ORD-0001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "ORD-0001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "del ord2",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/orders/ORD-0001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "ORD-0001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "del ord3",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/orders/ORD-0001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "ORD-0001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "del ord4",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/orders/ORD-0001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "ORD-0001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "del ord5",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/orders/ORD-0001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "ORD-0001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RES ORD1",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/orders/restore/ORD-0001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "restore",
+            "ORD-0001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RES ORD2",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/orders/restore/ORD-0001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "restore",
+            "ORD-0001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RES ORD3",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/orders/restore/ORD-0001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "restore",
+            "ORD-0001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RES ORD4",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/orders/restore/ORD-0001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "restore",
+            "ORD-0001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RES ORD 5",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/orders/restore/ORD-0001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "restore",
+            "ORD-0001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ord 5",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2NjEyNDIwLCJleHAiOjE3NzkyMDQ0MjB9.HR58LSBBGxhxgKrbx2D1IlLx8GyHEMht_KfNPN2sRWY",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"customer\": {\r\n    \"name\": \"Julianne MOORE\",\r\n    \"email\": \"j.moore@atelier.com\",\r\n    \"phone\": \"+1 (666) 123-4567\",\r\n    \"shippingAddress\": {\r\n      \"street\": \"123 Atelier Way\",\r\n      \"city\": \"Suite 400\",\r\n      \"state\": \"New York\",\r\n      \"zipCode\": \"12345\",\r\n      \"country\": \"NY\"\r\n    }\r\n  },\r\n  \"items\": [\r\n    {\r\n      \"productId\": \"7\",\r\n      \"name\": \"Silk Charmeuse Scarf\",\r\n      \"price\": 85,\r\n      \"quantity\": 1,\r\n      \"sku\": \"SKU-88219\"\r\n    },\r\n    {\r\n      \"productId\": \"8\",\r\n      \"name\": \"Handcrafted Glass Vase\",\r\n      \"price\": 240,\r\n      \"quantity\": 2,\r\n      \"sku\": \"SKU-11944\"\r\n    }\r\n  ],\r\n  \"subtotal\": 325.00,\r\n  \"tax\": 26.00,\r\n  \"shipping\": 15.00,\r\n  \"total\": 366.00,\r\n  \"status\": \"Pending\",\r\n  \"paymentStatus\": \"Pending\",\r\n  \"paymentMethod\": \"Credit Card\",\r\n  \"date\": \"oct 25,2023\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/orders",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ord 1 stats",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2ODM3MjEyLCJleHAiOjE3Nzk0MjkyMTJ9.Qzn8uGIoFyckNshpEYRG9lrdJQc-XGFCxUIVEBtX83U",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"status\": \"Delivered\"\r\n }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/orders/ORD-0001/status",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "orders",
+            "ORD-0001",
+            "status"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Dashboard Counts",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2ODM3MjEyLCJleHAiOjE3Nzk0MjkyMTJ9.Qzn8uGIoFyckNshpEYRG9lrdJQc-XGFCxUIVEBtX83U",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/dashboard/counts",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "dashboard",
+            "counts"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Welcome msg",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2ODM3MjEyLCJleHAiOjE3Nzk0MjkyMTJ9.Qzn8uGIoFyckNshpEYRG9lrdJQc-XGFCxUIVEBtX83U",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/dashboard/welcome",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "dashboard",
+            "welcome"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "static-overview",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2ODM3MjEyLCJleHAiOjE3Nzk0MjkyMTJ9.Qzn8uGIoFyckNshpEYRG9lrdJQc-XGFCxUIVEBtX83U",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/dashboard/static-overview",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "dashboard",
+            "static-overview"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "today date",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2ODM3MjEyLCJleHAiOjE3Nzk0MjkyMTJ9.Qzn8uGIoFyckNshpEYRG9lrdJQc-XGFCxUIVEBtX83U",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/dashboard/static-overview?range=today",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "dashboard",
+            "static-overview"
+          ],
+          "query": [
+            {
+              "key": "range",
+              "value": "today"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "last 7 days",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2ODM3MjEyLCJleHAiOjE3Nzk0MjkyMTJ9.Qzn8uGIoFyckNshpEYRG9lrdJQc-XGFCxUIVEBtX83U",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/dashboard/static-overview?range=last7days",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "dashboard",
+            "static-overview"
+          ],
+          "query": [
+            {
+              "key": "range",
+              "value": "last7days"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "last 30 days",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2ODM3MjEyLCJleHAiOjE3Nzk0MjkyMTJ9.Qzn8uGIoFyckNshpEYRG9lrdJQc-XGFCxUIVEBtX83U",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/dashboard/static-overview?range=last30days",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "dashboard",
+            "static-overview"
+          ],
+          "query": [
+            {
+              "key": "range",
+              "value": "last30days"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "this year",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2ODM3MjEyLCJleHAiOjE3Nzk0MjkyMTJ9.Qzn8uGIoFyckNshpEYRG9lrdJQc-XGFCxUIVEBtX83U",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/dashboard/static-overview?range=last30days",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "dashboard",
+            "static-overview"
+          ],
+          "query": [
+            {
+              "key": "range",
+              "value": "last30days"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "custom",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2ODM3MjEyLCJleHAiOjE3Nzk0MjkyMTJ9.Qzn8uGIoFyckNshpEYRG9lrdJQc-XGFCxUIVEBtX83U",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/dashboard/static-overview?range=custom&startDate=2024-10-12&endDate=2024-11-04",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "dashboard",
+            "static-overview"
+          ],
+          "query": [
+            {
+              "key": "range",
+              "value": "custom"
+            },
+            {
+              "key": "startDate",
+              "value": "2024-10-12"
+            },
+            {
+              "key": "endDate",
+              "value": "2024-11-04"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "product categories",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2ODM3MjEyLCJleHAiOjE3Nzk0MjkyMTJ9.Qzn8uGIoFyckNshpEYRG9lrdJQc-XGFCxUIVEBtX83U",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/dashboard/static-categories",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "dashboard",
+            "static-categories"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Dashboard Overview",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2ODM3MjEyLCJleHAiOjE3Nzk0MjkyMTJ9.Qzn8uGIoFyckNshpEYRG9lrdJQc-XGFCxUIVEBtX83U",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"defaultRange\": \"last7days\",\r\n  \"showStats\": true,\r\n  \"showCharts\": true,\r\n  \"refreshInterval\": 60000\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/dashboard/overview/settings",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "dashboard",
+            "overview",
+            "settings"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "static overview update",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2ODM3MjEyLCJleHAiOjE3Nzk0MjkyMTJ9.Qzn8uGIoFyckNshpEYRG9lrdJQc-XGFCxUIVEBtX83U",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "\r\n{\r\n  \"totalRevenue\": 50000,\r\n  \"totalOrders\": 1500,\r\n  \"pendingOrders\": 30,\r\n  \"completedOrders\": 10,\r\n  \"newCustomers\": 100\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/dashboard/static-overview",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "dashboard",
+            "static-overview"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "date range upd",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2ODM3MjEyLCJleHAiOjE3Nzk0MjkyMTJ9.Qzn8uGIoFyckNshpEYRG9lrdJQc-XGFCxUIVEBtX83U",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "\r\n{\r\n  \"range\": \"last7days\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/dashboard/overview/daterange",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "dashboard",
+            "overview",
+            "daterange"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "restore item 1",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3MDE2NjYyLCJleHAiOjE3Nzk2MDg2NjJ9.pglWNxejjxF2qrxDisowMJO5swgtJMYRE6RfDz5Qk90",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "\r\n{\r\n  \"range\": \"last7days\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/dashboard/items/restore/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "dashboard",
+            "items",
+            "restore",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "create dashboard item",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2ODM3MjEyLCJleHAiOjE3Nzk0MjkyMTJ9.Qzn8uGIoFyckNshpEYRG9lrdJQc-XGFCxUIVEBtX83U",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"type\": \"note\",\r\n  \"title\": \"Weekly Report\",\r\n  \"content\": \"Check sales data\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5001/api/dashboard/items",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "dashboard",
+            "items"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Read dashboard item",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2ODM3MjEyLCJleHAiOjE3Nzk0MjkyMTJ9.Qzn8uGIoFyckNshpEYRG9lrdJQc-XGFCxUIVEBtX83U",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/dashboard/items",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "dashboard",
+            "items"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete item 1",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJsaW5lYXItY29tbWVyY2UtdXNlciIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc2ODM3MjEyLCJleHAiOjE3Nzk0MjkyMTJ9.Qzn8uGIoFyckNshpEYRG9lrdJQc-XGFCxUIVEBtX83U",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5001/api/dashboard/items/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5001",
+          "path": [
+            "api",
+            "dashboard",
+            "items",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
